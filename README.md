@@ -1,4 +1,5 @@
-# Financial Risk Analyzer
+# Coorporate Risk Analysis
+
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -50,21 +51,8 @@ python main.py stress TSLA AAPL --scenario covid
 
 ---
 
-## 🚀 Quick Start
 
-### Installation
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/vdamov/financial-risk-analyzer.git
-cd financial-risk-analyzer
-
-# 2. Install dependencies (requires Python 3.8+)
-pip install -r requirements.txt
-
-# 3. Run your first analysis
-python main.py zscore TSLA
-```
 
 ### Common Use Cases
 
@@ -599,11 +587,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Support
-
-- **Issues:** [GitHub Issues](https://github.com/vdamov/financial-risk-analyzer/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/vdamov/financial-risk-analyzer/discussions)
-- **Documentation:** See module-specific help with `python main.py [module] --help`
 
 ---
 
